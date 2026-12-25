@@ -5,6 +5,7 @@ local.properties
 tools/libs/
 tools/out/
 *.apk
+!release/*.apk
 *.log
 # Signing keys never belong in the repository
 *.p12

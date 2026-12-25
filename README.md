@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/333william333/watt-meter/releases/latest"><b>⬇ Download the APK</b></a>
+  <a href="https://github.com/333william333/watt-meter/raw/main/release/WattMeter.apk"><b>⬇ Download the APK</b></a>
   &nbsp;·&nbsp; Android 8+ &nbsp;·&nbsp; 34 KB &nbsp;·&nbsp; No ads, no internet access
 </p>
 
@@ -27,7 +27,7 @@
 
 ## Install
 
-1. On your phone, open the [latest release](https://github.com/333william333/watt-meter/releases/latest) and download `WattMeter.apk`.
+1. On your phone, download [`WattMeter.apk`](https://github.com/333william333/watt-meter/raw/main/release/WattMeter.apk).
 2. Open the file. Allow installs from your browser if Android asks.
 3. Open Watt Meter and tap **Add widget**.
 4. Use the phone unplugged for a minute, so the app learns what it uses.
