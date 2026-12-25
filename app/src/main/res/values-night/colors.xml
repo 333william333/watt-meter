@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#101A15</color>
+    <color name="box">#1F2D26</color>
+    <color name="ink">#EDF4F0</color>
+    <color name="soft">#A9B8B0</color>
+    <color name="charge">#6BDC9E</color>
+    <color name="on_charge">#062515</color>
+    <color name="drain">#FFB183</color>
+</resources>

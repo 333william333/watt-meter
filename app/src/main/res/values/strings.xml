@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Watt Meter</string>
+    <string name="widget_name">Watt Meter</string>
+    <string name="widget_description">Charger and phone power, live</string>
+    <string name="channel_name">Live power</string>
+    <string name="charger">Charger</string>
+    <string name="phone">Phone</string>
+    <string name="battery">Battery</string>
+    <string name="rated">Charger max</string>
+    <string name="refresh">Refresh</string>
+    <string name="add_widget">Add widget</string>
+    <string name="add_by_hand">Touch and hold the Home screen, then Widgets</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="stopped">Stopped</string>
+    <string name="unit_title">Current unit</string>
+    <string name="unit_button">Unit: %1$s</string>
+    <string name="explain">~ is an estimate</string>
+</resources>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ground"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/ink"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView android:id="@+id/source" style="@style/Small" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout style="@style/Box">
+                <TextView style="@style/Small" android:text="@string/charger" />
+                <TextView android:id="@+id/charger_value" style="@style/Value" android:textColor="@color/charge" />
+                <TextView android:id="@+id/charger_note" style="@style/Small" />
+            </LinearLayout>
+
+            <LinearLayout style="@style/Box" android:layout_marginStart="12dp">
+                <TextView style="@style/Small" android:text="@string/phone" />
+                <TextView android:id="@+id/phone_value" style="@style/Value" android:textColor="@color/drain" />
+                <TextView android:id="@+id/phone_note" style="@style/Small" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/Line" android:layout_marginTop="16dp">
+            <TextView style="@style/LineName" android:text="@string/battery" />
+            <TextView android:id="@+id/battery" style="@style/LineValue" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/details" style="@style/Small" />
+
+        <se.wattmatare.app.GraphView
+            android:id="@+id/graph"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="12dp" />
+
+        <LinearLayout style="@style/Line" android:layout_marginTop="12dp">
+            <TextView style="@style/LineName" android:text="@string/rated" />
+            <TextView android:id="@+id/rated" style="@style/LineValue" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/Line">
+            <TextView style="@style/LineName" android:text="@string/refresh" />
+            <TextView android:id="@+id/refresh_value" style="@style/LineValue" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/refresh"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp" />
+
+        <Button
+            android:id="@+id/add_widget"
+            style="@style/MainButton"
+            android:layout_marginTop="8dp"
+            android:text="@string/add_widget" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/toggle" style="@style/HalfButton" />
+
+            <Button android:id="@+id/unit" style="@style/HalfButton" android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Small"
+            android:layout_marginTop="12dp"
+            android:text="@string/explain" />
+    </LinearLayout>
+</ScrollView>
